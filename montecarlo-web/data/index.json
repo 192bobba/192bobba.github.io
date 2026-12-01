@@ -1,5 +1,5 @@
 {
-"updated": 1795836643,
+"updated": 1796119828,
 "tickers": [
 {
 "ticker": "AMD",
@@ -733,7 +733,7 @@
 "ticker": "^STOXX50E",
 "file": "INDEX_STOXX50E.json",
 "name": "EURO STOXX 50 I",
-"currency": "",
+"currency": "EUR",
 "type": "INDEX"
 },
 {
@@ -767,7 +767,7 @@
 {
 "ticker": "GC=F",
 "file": "GC_EQ_F.json",
-"name": "Gold Dec 26",
+"name": "Gold Feb 27",
 "currency": "USD",
 "type": "FUTURE"
 },
