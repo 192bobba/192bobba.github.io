@@ -1,5 +1,5 @@
 {
-"updated": 1797641605,
+"updated": 1797907921,
 "tickers": [
 {
 "ticker": "AMD",
@@ -774,7 +774,7 @@
 {
 "ticker": "CL=F",
 "file": "CL_EQ_F.json",
-"name": "Crude Oil Jan 27",
+"name": "Crude Oil Feb 27",
 "currency": "USD",
 "type": "FUTURE"
 },
